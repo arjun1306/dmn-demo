@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="https://www.omg.org/spec/DMN/20191111/MODEL/" xmlns:modeler="http://camunda.org/schema/modeler/1.0" id="definitions_b0280875-c5f4-4855-a57b-13ee40095227" name="DRD" namespace="http://camunda.org/schema/1.0/dmn" modeler:executionPlatform="Camunda Cloud" modeler:executionPlatformVersion="8.6.0">
+  <decision id="sampleDecision" name="Sample Decision">
+    <decisionTable id="decisionTable_8455bb8f-9a49-4384-ae20-98d85a5f2635">
+      <input id="temperature" label="Temperature">
+        <inputExpression id="inputExpression_ae95a4bc-3ec1-4c0d-bb4e-d44e69afda0d" typeRef="number">
+          <text>temperature</text>
+        </inputExpression>
+      </input>
+      <output id="output_5079edbb-4650-4a56-8cea-24d2a9e082ca" label="Climate" name="climate" typeRef="string" />
+      <rule id="rule1">
+        <inputEntry id="inputEntry_rule1">
+          <text>&lt; 15</text>
+        </inputEntry>
+        <outputEntry id="outputEntry_rule1">
+          <text>"Cold"</text>
+        </outputEntry>
+      </rule>
+      <rule id="rule2">
+        <inputEntry id="inputEntry_rule2">
+          <text>&gt;= 15 and &lt; 25</text>
+        </inputEntry>
+        <outputEntry id="outputEntry_rule2">
+          <text>"Moderate"</text>
+        </outputEntry>
+      </rule>
+      <rule id="rule3">
+        <inputEntry id="inputEntry_rule3">
+          <text>&gt;= 25</text>
+        </inputEntry>
+        <outputEntry id="outputEntry_rule3">
+          <text>"Warm"</text>
+        </outputEntry>
+      </rule>
+    </decisionTable>
+  </decision>
+</definitions>
